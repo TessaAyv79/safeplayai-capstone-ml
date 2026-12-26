@@ -1,4 +1,8 @@
+<img src="https://tessaayv79.github.io/assets/art/safeplayai.svg" width="100%" alt="Chat messages with one flagged as a scam.">
+
 # SafePlayAI: Scam Message Detection
+
+[Project brief (PDF)](https://tessaayv79.github.io/briefs/safeplayai.pdf) · [Portfolio](https://tessaayv79.github.io)
 
 **Exploratory analysis and model comparison for detecting phishing and scam messages in gaming chats.**
 
