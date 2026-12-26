@@ -1,9 +1,8 @@
-# SafePlayAI Capstone: Scam Message Detection
+# SafePlayAI: Scam Message Detection
 
 **Exploratory analysis and model comparison for detecting phishing and scam messages in gaming chats.**
 
-> My notebooks from the SafePlayAI team project in CSCN8040 Case Studies in AI/ML, Conestoga College, 2025.
-> I led the team. Work by other team members is not included here.
+> This repository contains my own data analysis and modelling notebooks for SafePlayAI.
 
 ## Notebooks
 
